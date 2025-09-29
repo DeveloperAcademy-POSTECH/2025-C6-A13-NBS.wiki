@@ -1,7 +1,7 @@
 # 뉴BI 스TOP Wiki
 
 ## Git
-- 
+- [Git]https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS.wiki.git
 
 ## Document
 - [호우관성](https://ada13team.tistory.com/)
