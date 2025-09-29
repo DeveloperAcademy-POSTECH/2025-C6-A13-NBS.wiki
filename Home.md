@@ -1,5 +1,8 @@
 # 뉴BI 스TOP Wiki
 
+## Git
+- 
+
 ## Document
 - [호우관성](https://ada13team.tistory.com/)
 
