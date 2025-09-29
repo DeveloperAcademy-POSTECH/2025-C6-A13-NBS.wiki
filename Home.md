@@ -4,7 +4,7 @@
 - [Git](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git)
 
 ## Document
-- [호우관성](https://ada13team.tistory.com/)
+- [Team Blog](https://ada13team.tistory.com/)
 
 ## Teams
 <table>
