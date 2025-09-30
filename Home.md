@@ -1,11 +1,16 @@
 # 뉴BI 스TOP Wiki
 
+## Project Overview
+- 프로젝트 목표:
+- 핵심 기능:
+- 사용 기술 스택:
+
 ## User Flow
 
 ## Git
 - [Git](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git)
 
-## Document
+## Documents
 - [Team Blog](https://ada13team.tistory.com/)
 
 ## Teams
