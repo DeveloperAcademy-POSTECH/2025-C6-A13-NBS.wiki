@@ -1,5 +1,7 @@
 # 뉴BI 스TOP Wiki
 
+## User Flow
+
 ## Git
 - [Git](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git)
 
