@@ -59,7 +59,7 @@
       <a href=""><b>Jina</b></a>
     </td>
     <td align="center">
-      <a href=""><b>Juni</b></a>
+      <a href="https://github.com/hyejoon-jooni"><b>Juni</b></a>
     </td>
     <td align="center">
       <a href=""><b>Zigu</b></a>
