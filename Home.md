@@ -72,7 +72,7 @@
 
 <br>
 
-## Git Flow
+## Team Culture
 - [브랜치 전략]()
 - [커밋 규칙]()
 
