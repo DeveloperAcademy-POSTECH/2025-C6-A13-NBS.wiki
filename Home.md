@@ -1,27 +1,8 @@
-# 뉴BI 스TOP Wiki
+# NBS
 
-## Project Overview
-- 프로젝트 목표:
-- 핵심 기능:
-- 사용 기술 스택:
+| 뉴스를 새롭게 ! 뉴뉴스 ~ 🗞️
 
-<br>
-
-## User Flow
-
-<br>
-
-## Git Flow (Branch Strategy)
-- [Git Flow](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
-
-<br>
-
-## Documents
-- [Team Blog](https://ada13team.tistory.com/)
-
-<br>
-
-## Teams
+## 뉴BI 스TOP Teams
 <table>
   <tr>
     <td align="center">
@@ -84,3 +65,20 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+## User Flow
+
+<br>
+
+## Git Flow
+- [브랜치 전략]()
+- [커밋 규칙]()
+
+<br>
+
+## Documents
+- [Team Blog](https://ada13team.tistory.com/)
+
+<br>
