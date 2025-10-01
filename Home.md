@@ -27,7 +27,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/">                 
+      <a href="https://github.com/hyejoon-jooni">                 
         <img alt="" src="https://github.com/user-attachments/assets/f3aa5c54-a7a1-4596-a814-2d4b36491226" width="120" />            
       </a>
     </td>
