@@ -73,7 +73,7 @@
 <br>
 
 ## Git Flow
-- [Git Flow](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
+- [팀 문화](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
 
 <br>
 
