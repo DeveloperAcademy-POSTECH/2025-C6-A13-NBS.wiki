@@ -1,4 +1,4 @@
-# 🍀 팀 문화
+# 🍀 Git Flow
 뉴BI 스TOP 팀은 안정적인 협업을 위해 **Git Flow** 브랜치 전략을 사용합니다.  
 
 ### 📌 주요 브랜치
@@ -34,9 +34,3 @@
   - 제목: `Feature/login 구현`  
   - 내용: 작업 내역 / 변경 사항 / 체크리스트  
   - 최소 1명 이상 리뷰 후 Merge  
-
-* [팀 목표](https://posacademy.notion.site/C6-2472b843d5af80de99f1dd5c4a983b31?source=copy_link)
-# 📂 아카이브
-* [기획](https://posacademy.notion.site/C6-2472b843d5af80de99f1dd5c4a983b31?source=copy_link)
-* [디자인](https://posacademy.notion.site/C6-2472b843d5af80de99f1dd5c4a983b31?source=copy_link)
-* [개발](https://posacademy.notion.site/C6-2472b843d5af80de99f1dd5c4a983b31?source=copy_link)
