@@ -12,7 +12,7 @@
 <br>
 
 ## Git Flow (Branch Strategy)
-https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow
+[Git Flow](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
 
 <br>
 
