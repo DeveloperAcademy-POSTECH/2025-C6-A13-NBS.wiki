@@ -72,9 +72,8 @@
 
 <br>
 
-## Team Culture
-- [브랜치 전략]()
-- [커밋 규칙]()
+## Git Flow
+- [Git Flow](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
 
 <br>
 
