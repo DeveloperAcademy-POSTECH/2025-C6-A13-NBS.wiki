@@ -1,6 +1,8 @@
 # NBS
 
 > 뉴스를 새롭게 ! 뉴뉴스 ~ 🗞️
+<img width="300" height="430" alt="image" src="https://github.com/user-attachments/assets/19629151-b585-48a9-8908-f25eb2932398" />
+
 
 ## 뉴BI 스TOP Teams
 <table>
@@ -18,22 +20,22 @@
     </td>
     <td align="center">
       <a href="https://github.com/SeungEEE">                 
-         
+<img width="140" alt="SeungEEE" src="https://github.com/user-attachments/assets/1fe3df4d-9042-451f-af07-112ea76d5592" />
       </a>
     </td>
     <td align="center">
-      <a href="">                 
-        <img alt="Jina" src="https://github.com/user-attachments/assets/8a6bc480-225e-4783-aa17-de84e912aa19" width="120" />            
+      <a href="">        
+<img width="140" alt="Jina" src="https://github.com/user-attachments/assets/3676ee35-93d1-4af7-9447-6dfb435e6ed4" />       
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/hyejoon-jooni">                 
-        <img alt="image" src="https://github.com/user-attachments/assets/7acec6ba-8467-4b3a-8666-f0ded549e8f8" width="120" />            
+      <a href="https://github.com/hyejoon-jooni">    
+<img width="140" alt="image" src="https://github.com/user-attachments/assets/00cd5382-9daa-451e-90ed-4b35d373497b" />          
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/">                 
-        <img alt="image" src="https://github.com/user-attachments/assets/d9ae71c0-8e7d-46b2-a2c3-44e74fa916c8" width="120" />            
+<img width="140" alt="image" src="https://github.com/user-attachments/assets/d88732ad-aa9a-40fe-abe7-0c7a68d655e8" />         
       </a>
     </td>
   </tr>
