@@ -8,17 +8,17 @@
   <tr>
     <td align="center">
       <a href="https://github.com/yeoseongil">                 
-        <img alt="yeoseongil" src="https://github.com/user-attachments/assets/67beef80-ceee-4849-b62a-7c320fa60687" width="120" />            
+<img width="140" alt="yeoseongil" src="https://github.com/user-attachments/assets/7973885f-a9d2-4443-b805-3c6c7e6c0f1f" />            
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/dbsghdz1">                 
-        <img alt="dbsghdz1" src="https://github.com/user-attachments/assets/fa03d185-3101-4991-beb4-3e5a9ce9ea86" width="120" />            
+<img width="140" alt="dbsghdz1" src="https://github.com/user-attachments/assets/a563b354-65ec-46e1-be81-eb0d8ba6a7c5" />
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/SeungEEE">                 
-        <img alt="SeungEEE" src="https://github.com/user-attachments/assets/73287c6f-3abe-418b-ba06-72464df6e353" width="120" />            
+         
       </a>
     </td>
     <td align="center">
@@ -82,3 +82,6 @@
 - [Team Blog](https://ada13team.tistory.com/)
 
 <br>
+
+
+
