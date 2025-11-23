@@ -5,50 +5,46 @@
 
 ## 📑 Wiki 목차
 
-### 1. 🔍 프로젝트 개요
+### 🔍 프로젝트 개요
 - [Architecture Overview](./Architecture-Overview)
 - [Module Structure (Tuist)](./Module-Structure)
 - [TCA Architecture](./TCA-Architecture)
 
-### 2. 🌐 Safari & Share Extension
+### 🌐 Safari & Share Extension
 - [Safari Extension 구조](./Safari-Extension)
 - [Share Extension 동작 방식](./Share-Extension)
 - [Extension → App 데이터 전달(App Group)](./AppGroup-DataFlow)
 
-### 3. 🗂 Data & Storage
+### 🗂 Data & Storage
 - [SwiftData 모델링](./SwiftData)
 - [하이라이트 & 메모 저장 구조](./Highlight-Model)
 - [AppGroup 데이터 스펙(JSON)](./Data-Spec)
 
-### 4. 🧩 Feature 문서 (TCA)
+### 🧩 Feature 문서 (TCA)
 - [HighlightFeature](./HighlightFeature)
 - [ScrapFeature](./ScrapFeature)
 - [LibraryFeature](./LibraryFeature)
 - [SettingsFeature](./SettingsFeature)
 
-### 5. 🛠 개발 가이드
+### 🛠 개발 가이드
 - [Build & Setup Guide](./Build-Setup)
 - [Tuist 사용 가이드](./Tuist-Guide)
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
-### 6. 🚨 문제 해결
-- [Troubleshooting](./Troubleshooting)
-- [자주 발생하는 Extension 오류](./Extension-Issues)
-
-### 7. 🎨 디자인 시스템
+### 🎨 디자인 시스템
 - [DesignSystem 모듈 구조](./DesignSystem)
 - [UI Components (Button, Tag, Capsule 등)](./UI-Components)
 
-### 8. 📝 릴리즈 노트
+### 📝 릴리즈 노트
 - [Release Notes](./Release-Notes)
 
+### 🍀 Git Flow
+- [🍀 팀 문화](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
+
+### 🗞️ Documents
+- [Team Blog](https://ada13team.tistory.com/)
 
 ---
-
-## 🧱 TapTap 기술 핵심 요약
-
-### **📌 전체 구조**
-아키텍처는 다음 흐름을 기반으로 동작합니다:
 
 
 ## 뉴BI 스TOP Teams
@@ -117,22 +113,3 @@
     </td>
   </tr>
 </table>
-
-<br>
-
-## User Flow
-
-<br>
-
-## Git Flow
-- [🍀 팀 문화](https://github.com/DeveloperAcademy-POSTECH/2025-C6-A13-NBS/wiki/Git-Flow)
-
-<br>
-
-## Documents
-- [Team Blog](https://ada13team.tistory.com/)
-
-<br>
-
-
-
