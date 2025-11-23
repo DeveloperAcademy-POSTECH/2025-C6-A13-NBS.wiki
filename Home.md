@@ -31,6 +31,10 @@
 - [Tuist 사용 가이드](./Tuist-Guide)
 - [Extension 디버깅 가이드](./Extension-Debugging)
 
+### 🚨 문제 해결
+- [Troubleshooting](./Troubleshooting)
+- [자주 발생하는 Extension 오류](./Extension-Issues)
+
 ### 🎨 디자인 시스템
 - [DesignSystem 모듈 구조](./DesignSystem)
 - [UI Components (Button, Tag, Capsule 등)](./UI-Components)
